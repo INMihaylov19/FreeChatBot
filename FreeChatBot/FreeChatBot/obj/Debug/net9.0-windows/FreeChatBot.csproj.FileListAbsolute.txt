@@ -1,0 +1,14 @@
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\bin\Debug\net9.0-windows\FreeChatBot.exe
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\bin\Debug\net9.0-windows\FreeChatBot.deps.json
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\bin\Debug\net9.0-windows\FreeChatBot.runtimeconfig.json
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\bin\Debug\net9.0-windows\FreeChatBot.dll
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\bin\Debug\net9.0-windows\FreeChatBot.pdb
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.AssemblyInfoInputs.cache
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.AssemblyInfo.cs
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.csproj.CoreCompileInputs.cache
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.dll
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\refint\FreeChatBot.dll
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.pdb
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\FreeChatBot.genruntimeconfig.cache
+C:\Users\IvanMihaylov\RiderProjects\FreeChatBot\FreeChatBot\obj\Debug\net9.0-windows\ref\FreeChatBot.dll
